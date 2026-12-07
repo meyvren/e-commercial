@@ -11,4 +11,5 @@ export interface Goods {
     costPrice: number,
     remainder: number,
     ads_price: number,
+    in_stock: boolean,
 }
