@@ -1,5 +1,5 @@
 
-type marketplaceTitle = 'WB' | 'Ozon'
+type marketplaceTitle = 'WB' | 'Ozon' | 'Y.Market' | 'Dns'
 
 export interface Goods {
     id: number,
@@ -10,4 +10,5 @@ export interface Goods {
     commission: number,
     costPrice: number,
     remainder: number,
+    ads_price: number,
 }
