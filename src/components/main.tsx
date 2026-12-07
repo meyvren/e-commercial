@@ -23,7 +23,7 @@ export default function Main({ goods }: MainProps) {
                             <div 
                                 key={item.id}
                                 className={
-                                    `flex justify-center items-center flex-col border border-white/30 rounded-2xl m-3 p-4 min-w-60 shadow-xl 
+                                    `relative flex justify-center items-center flex-col border border-white/30 rounded-2xl m-3 p-4 min-w-60 shadow-xl 
                                     
                                     ${item.marketplace === 'WB' 
                                         ? 'hover:border-purple-500/50' 
@@ -52,8 +52,13 @@ export default function Main({ goods }: MainProps) {
                                         : ''}`
                                 }
                             >
-                                <div className="flex justify-start flex-col w-full p-2">
-                                    <h1 className="border-b border-white/30 text-center mb-2">{item.title}</h1>
+                                {
+                                    item.in_stock ? (<span className="absolute top-0 right-0 p-2 text-lg text-green-500 animate-pulse">В наличии</span>) : (<span className="absolute top-0 right-0 p-2 text-lg text-red-500 animate-pulse">Нет в наличии</span>)
+                                }
+                                <div className=" flex justify-start flex-col w-full p-2">
+                                    <h1 className='border-b border-white/30 mb-2 mt-3'>
+                                        {item.title}
+                                    </h1>
                                     <p className={`
                                         ${item.marketplace === 'WB' 
                                         ? 'text-purple-400' 
