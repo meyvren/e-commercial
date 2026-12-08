@@ -1,16 +1,20 @@
 import { Goods } from "../types/types";
 
 export const goods: Goods[] = [
-    { 
-        id: 1, 
-        code: "SKU_LAMP-001", 
-        title: "Настольная лампа", 
-        marketplace: "WB", commission: 15, 
-        costPrice: 500, 
-        price: 1000, 
-        remainder: 90, 
-        ads_price: 50, 
-        in_stock: true 
+    {
+        id: 1,
+        code: "SKU_LAMP-001",
+        title: "Настольная лампа",
+        marketplace: "WB",
+        commission: 15,
+        costPrice: 500,
+        price: 1000,
+        remainder: 90,
+        ads_price: 50,
+        in_stock: true,
+        weekly_sales: 42,
+        total_sales: 510,
+        return_percent: 4.2,
     },
     {
         id: 2,
@@ -22,7 +26,10 @@ export const goods: Goods[] = [
         price: 750,
         remainder: 140,
         ads_price: 150,
-        in_stock: false
+        in_stock: false,
+        weekly_sales: 19,
+        total_sales: 340,
+        return_percent: 2.8,
     },
     {
         id: 3,
@@ -34,7 +41,10 @@ export const goods: Goods[] = [
         price: 890,
         remainder: 45,
         ads_price: 250,
-        in_stock: true
+        in_stock: true,
+        weekly_sales: 27,
+        total_sales: 425,
+        return_percent: 3.5,
     },
     {
         id: 4,
@@ -46,7 +56,10 @@ export const goods: Goods[] = [
         price: 1100,
         remainder: 210,
         ads_price: 50,
-        in_stock: false
+        in_stock: false,
+        weekly_sales: 64,
+        total_sales: 890,
+        return_percent: 1.9,
     },
     {
         id: 5,
@@ -58,7 +71,10 @@ export const goods: Goods[] = [
         price: 450,
         remainder: 310,
         ads_price: 25,
-        in_stock: true
+        in_stock: true,
+        weekly_sales: 115,
+        total_sales: 1640,
+        return_percent: 5.1,
     },
     {
         id: 6,
@@ -70,7 +86,10 @@ export const goods: Goods[] = [
         price: 2100,
         remainder: 28,
         ads_price: 75,
-        in_stock: true
+        in_stock: true,
+        weekly_sales: 31,
+        total_sales: 470,
+        return_percent: 3.1,
     },
     {
         id: 7,
@@ -82,7 +101,10 @@ export const goods: Goods[] = [
         price: 1250,
         remainder: 75,
         ads_price: 60,
-        in_stock: false
+        in_stock: false,
+        weekly_sales: 23,
+        total_sales: 390,
+        return_percent: 2.4,
     },
     {
         id: 8,
@@ -94,7 +116,10 @@ export const goods: Goods[] = [
         price: 2990,
         remainder: 15,
         ads_price: 40,
-        in_stock: true
+        in_stock: true,
+        weekly_sales: 38,
+        total_sales: 620,
+        return_percent: 6.4,
     },
     {
         id: 9,
@@ -106,7 +131,10 @@ export const goods: Goods[] = [
         price: 4500,
         remainder: 34,
         ads_price: 350,
-        in_stock: false
+        in_stock: false,
+        weekly_sales: 14,
+        total_sales: 265,
+        return_percent: 7.2,
     },
     {
         id: 10,
@@ -118,7 +146,10 @@ export const goods: Goods[] = [
         price: 390,
         remainder: 420,
         ads_price: 100,
-        in_stock: true
+        in_stock: true,
+        weekly_sales: 92,
+        total_sales: 1380,
+        return_percent: 2.1,
     },
     {
         id: 11,
@@ -130,7 +161,10 @@ export const goods: Goods[] = [
         price: 3400,
         remainder: 60,
         ads_price: 150,
-        in_stock: false
+        in_stock: false,
+        weekly_sales: 21,
+        total_sales: 315,
+        return_percent: 4.8,
     },
     {
         id: 12,
@@ -142,7 +176,10 @@ export const goods: Goods[] = [
         price: 1650,
         remainder: 82,
         ads_price: 200,
-        in_stock: true
+        in_stock: true,
+        weekly_sales: 49,
+        total_sales: 730,
+        return_percent: 3.9,
     },
     {
         id: 13,
@@ -154,7 +191,10 @@ export const goods: Goods[] = [
         price: 2350,
         remainder: 50,
         ads_price: 500,
-        in_stock: false
+        in_stock: false,
+        weekly_sales: 29,
+        total_sales: 490,
+        return_percent: 4.5,
     },
     {
         id: 14,
@@ -166,7 +206,10 @@ export const goods: Goods[] = [
         price: 690,
         remainder: 185,
         ads_price: 1000,
-        in_stock: true
+        in_stock: true,
+        weekly_sales: 56,
+        total_sales: 810,
+        return_percent: 3.3,
     },
     {
         id: 15,
@@ -178,6 +221,9 @@ export const goods: Goods[] = [
         price: 1990,
         remainder: 40,
         ads_price: 750,
-        in_stock: false
+        in_stock: false,
+        weekly_sales: 17,
+        total_sales: 295,
+        return_percent: 5.7,
     },
 ];
