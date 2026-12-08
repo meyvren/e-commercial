@@ -12,4 +12,7 @@ export interface Goods {
     remainder: number,
     ads_price: number,
     in_stock: boolean,
+    weekly_sales: number,
+    total_sales: number,
+    return_percent: number,
 }
